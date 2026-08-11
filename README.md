@@ -53,6 +53,8 @@
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 </p>
 
@@ -65,50 +67,66 @@
   <img src="https://img.shields.io/badge/Agile%2FScrum-0052CC?style=flat-square&logo=jira&logoColor=white"/>
 </p>
 
+---
+
+## 💼 Experience
+
+**Full-Stack Development Intern — IIDT-Black Bucks**
+*May 2024 – Jul 2024*
+- Built a task-management module using **React** and **Django REST Framework**, streamlining task tracking for a 12-member pilot team and cutting manual status updates by ~35%
+- Developed a real-time budgeting feature with live updates, improving daily active usage among test users by ~40%
+- Optimized backend API response times by ~50% through query refactoring and reduced payload sizes
+- Improved UI responsiveness across mobile, tablet, and desktop breakpoints
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 [Volunteer Opportunities Hub](#) — Backend REST API
+### 🔹 AI Spend Audit — Financial Analysis Tool
+`React` `Node.js` `LLM Integration` `REST API`
+- Built an AI-assisted spend audit tool for startup founders, separating deterministic financial calculations from LLM-generated narrative summaries for accuracy and auditability
+- Designed shareable audit report URLs and a clean, founder-friendly UX
+- Validated the MVP through structured user interviews before feature lock
+
+### 🔹 AI-Guard: Fake Job Posting Detector — Machine Learning
+`Python` `Scikit-learn` `NLP`
+- Built a **KNN-based classification model** to detect fraudulent job postings using text analysis
+- Engineered features from job description text to surface scam patterns automatically
+- Applied to help protect job seekers from posting fraud at scale
+
+### 🔹 YouTube Comment Analyzer — AI + Data Analytics
+`Python` `Flask` `Google Gemini API` `YouTube Data API`
+- Performed large-scale sentiment analysis on **10,000+ comments**, achieving **90% classification accuracy**
+- Built an analytics dashboard with sentiment filters and statistical visualizations
+- Integrated Gemini API for AI-assisted comment categorization
+
+### 🔹 AI Time Analytics Dashboard — Full-Stack Productivity Platform
+`React` `Firebase` `JavaScript`
+- Built a full-stack productivity tracker with secure authentication and analytics dashboards
+- Designed a responsive, dark-themed UI using reusable, modular React components
+- Added interactive visualizations for task completion and productivity trend tracking
+
+### 🔹 Volunteer Opportunities Hub — Backend REST API
 `Node.js` `Express.js` `Supabase` `PostgreSQL` `JWT` `RBAC`
 - Developed a RESTful backend using Node.js and Express.js for managing volunteer opportunities, users, and applications
 - Integrated Supabase PostgreSQL for structured data storage and database operations
 - Implemented JWT-based authentication and role-based access control (RBAC) to secure protected routes and user-specific functionality
 - Built modular API routes supporting CRUD operations across user management, opportunity management, and application workflows
 
-### 🔹 [AI-Guard: Fake Job Posting Detector](#) — Machine Learning
-`Python` `Scikit-learn` `NLP`
-- Built a **KNN-based classification model** to detect fraudulent job postings using text analysis
-- Engineered features from job description text to surface scam patterns automatically
-- Applied to help protect job seekers from posting fraud at scale
-
-### 🔹 [YouTube Comment Analyzer](#) — AI + Data Analytics
-`Python` `Flask` `Google Gemini API` `YouTube Data API`
-- Performed large-scale sentiment analysis on **10,000+ comments**, achieving **90% classification accuracy**
-- Built an analytics dashboard with sentiment filters and statistical visualizations
-- Integrated Gemini API for AI-assisted comment categorization
-
-### 🔹 [AI Time Analytics Dashboard](#) — Full-Stack Productivity Platform
-`React` `Firebase` `JavaScript`
-- Built a full-stack productivity tracker with secure authentication and analytics dashboards
-- Designed a responsive, dark-themed UI using reusable, modular React components
-- Added interactive visualizations for task completion and productivity trend tracking
-
 <details>
 <summary><b>📦 More Projects</b></summary>
 <br>
 
-**[AI Data Annotation & Labeling Tool](#)** — `React.js` `AI Labeling`
+**AI Data Annotation & Labeling Tool** — `React.js` `AI Labeling`
 Web-based tool for labeling text data (reviews, chats, feedback) for NLP/LLM training, with manual + AI-assisted annotation and CSV/JSON export.
 
-**[Online Chat Application](#)** — `Java` `Spring Security` `Maven`
+**Online Chat Application** — `Java` `Spring Security` `Maven`
 Encrypted chat platform with role-based authentication/authorization, packaged with Maven — cut build time by 40% via dependency optimization.
 
-**[Hostel Hub](#)** — `React.js` `MongoDB`
+**Hostel Hub** — `React.js` `MongoDB`
 Responsive hostel management front end with dynamic components and streamlined navigation.
 
-**[Smart Cap (IoT)](#)** — `Arduino` `DHT-11` `Peltier Module`
+**Smart Cap (IoT)** — `Arduino` `DHT-11` `Peltier Module`
 Solar-powered smart cap with automatic cooling, sensor integration, and battery management for outdoor worker safety.
 
 </details>
@@ -122,11 +140,10 @@ KKR & KSR Institute of Technology and Sciences, Guntur, AP — **CGPA: 8.12 / 10
 
 ## 📜 Certifications
 
-- ✅ ServiceNow Certified Application Developer *(March 2026)*
-- ✅ ServiceNow Certified System Administrator *(March 2026)*
+- ✅ ServiceNow Certified Application Developer *(Jun 2025)*
+- ✅ ServiceNow Certified System Administrator *(Apr 2025)*
 - ✅ Responsive Web Design — freeCodeCamp *(Mar 2025)*
 - ✅ Java Full Stack Development — Wipro *(Jan 2024)*
-- ✅ Full Stack Development using GenAI — Masai *(June 2026)*
 
 ---
 
