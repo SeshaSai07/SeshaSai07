@@ -119,22 +119,18 @@ KKR & KSR Institute of Technology and Sciences, Guntur, AP — **CGPA: 8.12 / 10
 - ✅ Java Full Stack Development — Wipro *(Jan 2024)*
 
 ---
-
 ## 📊 GitHub Stats
-
+ 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=SeshaSai07&show_icons=true&theme=radical&hide_border=false&count_private=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SeshaSai07&theme=radical&hide_border=false" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=SeshaSai07&theme=radical&hide_border=false" height="165"/>
 </p>
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SeshaSai07&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SeshaSai07&layout=compact&theme=radical&hide_border=false" height="165"/>
 </p>
-
 ---
 
 ## 📫 Let's Connect
