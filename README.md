@@ -1,14 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1000&color=00C7F7&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B%2C+I'm+Lakshmi+Sesha+Sai;MERN+%7C+Java+Full+Stack+Developer;Building+Scalable+Web+%26+AI-Integrated+Apps;Open+to+SDE+%2F+Full+Stack+Roles" alt="Typing Animation" />
-</h1>
-
-<p align="center">
-  <a href="https://personal-portfolio-nine-opal-dtwgtlqv8w.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7F7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:maddinenilakshmiseshasai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/lakshmi-sesha-sai-maddineni-688648257/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <!-- Add your resume PDF link here — recruiters look for this first -->
-  <a href="#"><img src="https://img.shields.io/badge/Resume-View-4CAF50?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
-</p>
+<h1 align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1000&color=00C7F7&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B%2C+I'm+Lakshmi+Sesha+Sai;MERN+%7C+Java+Full+Stack+Developer;Building+Scalable+Web+%26+AI-Integrated+Apps;Open+to+SDE+%2F+Full+Stack+Roles" alt="Typing Animation" /> </h1> <p align="center"> <a href="https://personal-portfolio-nine-opal-dtwgtlqv8w.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7F7?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:maddinenilakshmiseshasai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/lakshmi-sesha-sai-maddineni-688648257/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="./Maddineni_Lakshmi_Sesha_Sai_Java_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-4CAF50?style=for-the-badge&logo=readdotcv&logoColor=white"/></a> </p>
 
 ---
 
@@ -70,12 +60,6 @@
 ---
 
 ## 🚀 Featured Projects
-
-### 🔹 AI Spend Audit — Financial Analysis Tool
-`React` `Node.js` `LLM Integration` `REST API`
-- Built an AI-assisted spend audit tool for startup founders, separating deterministic financial calculations from LLM-generated narrative summaries for accuracy and auditability
-- Designed shareable audit report URLs and a clean, founder-friendly UX
-- Validated the MVP through structured user interviews before feature lock
 
 ### 🔹 AI-Guard: Fake Job Posting Detector — Machine Learning
 `Python` `Scikit-learn` `NLP`
