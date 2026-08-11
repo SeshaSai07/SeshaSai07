@@ -71,10 +71,14 @@
 - Designed backend functionality with a focus on secure, maintainable, and scalable API architecture.
 
 ### 🔹 AI Time Analytics Dashboard — Full-Stack Productivity Platform
-`React` `Firebase` `JavaScript`
-- Built a full-stack productivity tracker with secure authentication and analytics dashboards
-- Designed a responsive, dark-themed UI using reusable, modular React components
-- Added interactive visualizations for task completion and productivity trend tracking
+
+`React` `JavaScript` `Firebase Auth` `Cloud Firestore` `Recharts`
+
+- Built a productivity tracking application using React and Firebase.
+- Implemented user authentication and cloud-based activity storage.
+- Added validation to maintain accurate daily time allocation.
+- Built interactive charts to visualize productivity trends and task completion.
+- Designed a responsive interface using reusable React components.
 
 ### 🔹 AI-Guard: Fake Job Posting Detector — Machine Learning
 `Python` `Scikit-learn` `NLP`
