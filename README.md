@@ -69,17 +69,6 @@
 
 ---
 
-## 💼 Experience
-
-**Full-Stack Development Intern — IIDT-Black Bucks**
-*May 2024 – Jul 2024*
-- Built a task-management module using **React** and **Django REST Framework**, streamlining task tracking for a 12-member pilot team and cutting manual status updates by ~35%
-- Developed a real-time budgeting feature with live updates, improving daily active usage among test users by ~40%
-- Optimized backend API response times by ~50% through query refactoring and reduced payload sizes
-- Improved UI responsiveness across mobile, tablet, and desktop breakpoints
-
----
-
 ## 🚀 Featured Projects
 
 ### 🔹 AI Spend Audit — Financial Analysis Tool
