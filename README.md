@@ -65,26 +65,19 @@
   <img src="https://img.shields.io/badge/Agile%2FScrum-0052CC?style=flat-square&logo=jira&logoColor=white"/>
 </p>
 
----
-
-## 💼 Experience
-
-**Full-Stack Development Intern — IIDT-Black Bucks**
-*May 2024 – Jul 2024*
-- Built a task-management module using **React** and **Django REST Framework**, streamlining task tracking for a 12-member pilot team and cutting manual status updates by ~35%
-- Developed a real-time budgeting feature with live updates, improving daily active usage among test users by ~40%
-- Optimized backend API response times by ~50% through query refactoring and reduced payload sizes
-- Improved UI responsiveness across mobile, tablet, and desktop breakpoints
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 [AI Spend Audit](#) — Financial Analysis Tool
-`React` `Node.js` `LLM Integration` `REST API`
-- Built an AI-assisted spend audit tool for startup founders, separating deterministic financial calculations from LLM-generated narrative summaries for accuracy and auditability
-- Designed shareable audit report URLs and a clean, founder-friendly UX
-- Validated the MVP through structured user interviews before feature lock
+### 🤝 Volunteer Opportunities Hub
+
+**Node.js · Express.js · Supabase · PostgreSQL · JWT · REST APIs · RBAC**
+
+- Developed a RESTful backend using Node.js and Express.js for managing volunteer opportunities, users, and applications.
+- Integrated Supabase PostgreSQL for structured data storage and database operations.
+- Implemented JWT-based authentication and role-based access control (RBAC) to secure protected routes and user-specific functionality.
+- Built modular API routes supporting CRUD operations, user management, opportunity management, and application workflows.
 
 ### 🔹 [AI-Guard: Fake Job Posting Detector](#) — Machine Learning
 `Python` `Scikit-learn` `NLP`
@@ -131,10 +124,11 @@ KKR & KSR Institute of Technology and Sciences, Guntur, AP — **CGPA: 8.12 / 10
 
 ## 📜 Certifications
 
-- ✅ ServiceNow Certified Application Developer *(Jun 2025)*
-- ✅ ServiceNow Certified System Administrator *(Apr 2025)*
+- ✅ ServiceNow Certified Application Developer *(March 2026)*
+- ✅ ServiceNow Certified System Administrator *(March 2026)*
 - ✅ Responsive Web Design — freeCodeCamp *(Mar 2025)*
 - ✅ Java Full Stack Development — Wipro *(Jan 2024)*
+- ✅ Full Stack Development using GenAI — Masai *(June 2026)*
 
 ---
 
