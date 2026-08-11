@@ -70,14 +70,12 @@
 
 ## 🚀 Featured Projects
 
-### 🤝 Volunteer Opportunities Hub
-
-**Node.js · Express.js · Supabase · PostgreSQL · JWT · REST APIs · RBAC**
-
-- Developed a RESTful backend using Node.js and Express.js for managing volunteer opportunities, users, and applications.
-- Integrated Supabase PostgreSQL for structured data storage and database operations.
-- Implemented JWT-based authentication and role-based access control (RBAC) to secure protected routes and user-specific functionality.
-- Built modular API routes supporting CRUD operations, user management, opportunity management, and application workflows.
+### 🔹 [Volunteer Opportunities Hub](#) — Backend REST API
+`Node.js` `Express.js` `Supabase` `PostgreSQL` `JWT` `RBAC`
+- Developed a RESTful backend using Node.js and Express.js for managing volunteer opportunities, users, and applications
+- Integrated Supabase PostgreSQL for structured data storage and database operations
+- Implemented JWT-based authentication and role-based access control (RBAC) to secure protected routes and user-specific functionality
+- Built modular API routes supporting CRUD operations across user management, opportunity management, and application workflows
 
 ### 🔹 [AI-Guard: Fake Job Posting Detector](#) — Machine Learning
 `Python` `Scikit-learn` `NLP`
