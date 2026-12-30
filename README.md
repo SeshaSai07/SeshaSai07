@@ -1,13 +1,20 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1000&color=00C7F7&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Lakshmi+Sesha+Sai;Software+Developer+%7C+Full-Stack+Developer;Java+%7C+MERN+%7C+React+%7C+Node.js;Building+Real-World+Web+%26+AI+Applications;Open+to+Software+Development+Opportunities" alt="Typing Animation" /></h1> </h1> <p align="center"> <a href="https://lakshmi-sesha-sai-portfolio.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7F7?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:maddinenilakshmiseshasai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/lakshmi-sesha-sai-maddineni-688648257/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="./Maddineni_Lakshmi_Sesha_Sai_Java_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-4CAF50?style=for-the-badge&logo=readdotcv&logoColor=white"/></a> </p>
 
----
+<div align="center">
+  <a href="https://github.com/SeshaSai07">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E294E,40:3E16A2,75:BA1CB2,100:5E121F&height=180&section=header&text=Maddineni%20Lakshmi%20Sesha%20Sai&fontSize=42&fontColor=ffffff&fontAlignY=44&desc=Full%20Stack%20Developer%20%C2%B7%20Java%20Backend%20%C2%B7%20MERN&descAlignY=68&descSize=15&animation=twinkling" alt="Maddineni Lakshmi Sesha Sai" width="100%" />
+  </a>
+</div>
+
+<p align="center"> <a href="https://lakshmi-sesha-sai-portfolio.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7F7?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:maddinenilakshmiseshasai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/lakshmi-sesha-sai-maddineni-688648257/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="./Maddineni_Lakshmi_Sesha_Sai_Java_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-4CAF50?style=for-the-badge&logo=readdotcv&logoColor=white"/></a> </p>
+
+
 
 ## 👋 About Me
 
 - 🎯 Full Stack Developer specializing in the **MERN stack** and **Java-based backend systems**
-- 🧠 Building **AI-integrated applications** — combining traditional software engineering with ML/LLM features
-- 🏗️ Comfortable across the stack: React front ends, REST APIs, Java backend development, and SQL/NoSQL data layers
+- ⚙️ Focused on building **reliable, end-to-end systems** — from RESTful API design and JWT/RBAC authentication to real-time updates and cloud deployments
+- 🧪 Pragmatic problem solver who relies on **clean architecture, structured debugging, and thorough edge-case testing** before shipping
 - 📈 Focused on writing clean, maintainable code and building responsive, user-focused applications
 - 🌱 Currently sharpening **Data Structures & Algorithms** and **system design** fundamentals
 - 💬 Ask me about: React, Java, Node.js, REST APIs, or building AI-powered web applications
@@ -70,15 +77,22 @@
 - Built modular API routes supporting CRUD operations and role-specific workflows.
 - Designed backend functionality with a focus on secure, maintainable, and scalable API architecture.
 
-### 🔹 AI Time Analytics Dashboard — Full-Stack Productivity Platform
+### 🔹 KrikBuzz Live — Real-Time Cricket Match Centre
+`React` `Node.js` `MongoDB Atlas` `Redis` `WebSockets` `JWT` `RBAC` `Gemini AI`
 
-`React` `JavaScript` `Firebase Auth` `Cloud Firestore` `Recharts`
+- Built and deployed a real-time cricket match centre featuring a legal-ball scoreboard, live over predictions, and competitive leaderboards.
+- Engineered ordered WebSocket reconnect replay backed by Redis pub/sub to ensure reliable, consistent live state delivery across clients.
+- Implemented JWT authentication, role-based access control (RBAC), and rate-limited AI-moderated live chat to keep interactions secure and responsive.
+- Integrated grounded Gemini AI commentary and Q&A with deterministic guardrails for accurate, context-aware match insights.
+- Deployed end-to-end across Vercel, Render, and MongoDB Atlas with automated edge-case testing.
 
-- Built a productivity tracking application using React and Firebase.
-- Implemented user authentication and cloud-based activity storage.
-- Added validation to maintain accurate daily time allocation.
-- Built interactive charts to visualize productivity trends and task completion.
-- Designed a responsive interface using reusable React components.
+### 🔹 Civic Pulse — Civic Issue Reporting & Tracking Platform
+`React.js` `Node.js` `Express.js` `PostgreSQL` `REST API` `JWT`
+
+- Built a full-stack civic engagement platform enabling citizens to report, track, and upvote local community issues (roads, sanitation, utilities, safety).
+- Designed RESTful backend APIs with role-based workflows for citizens and administrators to submit, prioritize, and update issue resolution statuses.
+- Implemented secure user authentication and structured relational data storage for tracking issue categories, locations, and status timelines.
+- Created a responsive, user-friendly frontend with interactive filtering by category, status, and priority for clear visibility into community updates.
 
 ### 🔹 AI-Guard: Fake Job Posting Detector — Machine Learning
 `Python` `Scikit-learn` `NLP`
@@ -86,25 +100,15 @@
 - Applied text preprocessing and feature extraction to identify suspicious job-posting patterns.
 - Built a prediction workflow that classifies job postings based on learned fraud indicators.
 
-## ☕ Online Chat Application — Java Backend Application
-
-`Java` `Spring Security` `Maven` `Authentication` `Authorization`
-
-- Developed a Java-based chat application supporting authenticated user communication.
-- Implemented authentication and role-based authorization using Spring Security.
-- Secured protected application functionality based on user roles and permissions.
-- Used Maven for dependency management and project builds.
-
-
-### 🔹 YouTube Comment Analyzer — AI + Data Analytics
-`Python` `Flask` `Google Gemini API` `YouTube Data API`
-- Performed large-scale sentiment analysis on **10,000+ comments**, achieving **90% classification accuracy**
-- Built an analytics dashboard with sentiment filters and statistical visualizations
-- Integrated Gemini API for AI-assisted comment categorization
-
 <details>
 <summary><b>📦 More Projects</b></summary>
 <br>
+
+**Online Chat Application** — `Java` `Spring Security` `Maven`
+Java-based chat app with authenticated user communication, Spring Security role-based authorization, and Maven-managed builds.
+
+**YouTube Comment Analyzer** — `Python` `Flask` `Gemini API` `YouTube Data API`
+Sentiment analysis dashboard for 10,000+ comments (90% accuracy) with AI-assisted categorization, filters, and visualizations.
 
 **AI Data Annotation & Labeling Tool** — `React.js` `AI Labeling`
 Web-based tool for labeling text data (reviews, chats, feedback) for NLP/LLM training, with manual + AI-assisted annotation and CSV/JSON export.
@@ -135,10 +139,11 @@ KKR & KSR Institute of Technology and Sciences, Guntur, AP — **CGPA: 8.12 / 10
 
 ## 📜 Certifications
 
-- ✅ ServiceNow Certified Application Developer *(Jun 2025)*
-- ✅ ServiceNow Certified System Administrator *(Apr 2025)*
+- ✅ ServiceNow Certified Application Developer *(Mar 2026)*
+- ✅ ServiceNow Certified System Administrator *(Mar 2026)*
+- ✅ JavaScript Full Stack Development — Masai *(June 2026)*
 - ✅ Responsive Web Design — freeCodeCamp *(Mar 2025)*
-- ✅ Java Full Stack Development — Wipro *(Jan 2024)*
+- ✅ Java Full Stack Development — Wipro *(Oct 2024)*
 
 ---
 ## 📊 GitHub Stats
